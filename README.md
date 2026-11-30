@@ -2,7 +2,7 @@
   <img src="assets/brand/folio.png" width="72" height="72" alt="">
   <h1>Folio · 简页</h1>
   <p>本地文件工作台。写 Markdown、改代码、给文档做笔记，也能用 SSH 连服务器。</p>
-  <p><a href="https://bujiuzhi.github.io/Folio/">官网</a> · <a href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.12">下载 v0.1.12</a> · <a href="https://bujiuzhi.github.io/Folio/assets/video/folio.mp4?v=promo2">53 秒产品宣传片</a></p>
+  <p><a href="https://bujiuzhi.github.io/Folio/">官网</a> · <a href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.13">下载 v0.1.13</a> · <a href="https://bujiuzhi.github.io/Folio/assets/video/folio.mp4?v=promo2">53 秒产品宣传片</a></p>
   <p><a href="README.md">中文</a> · <a href="README.en.md">English</a></p>
 </div>
 
@@ -10,11 +10,11 @@
 
 | 平台 | 安装包 | 怎么装 |
 | --- | --- | --- |
-| macOS | [Apple 芯片](https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_aarch64.dmg) · [Intel](https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_x64.dmg) | 打开 DMG，把 Folio 拖进「应用程序」。 |
-| Windows x64 | [安装程序](https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_x64-setup.exe) | 运行下载的 EXE。 |
-| Linux x64 | [DEB](https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_amd64.deb) · [AppImage](https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_amd64.AppImage) | 用包管理器安装 DEB，或给 AppImage 执行权限后直接运行。 |
+| macOS | [Apple 芯片](https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_aarch64.dmg) · [Intel](https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_x64.dmg) | 打开 DMG，把 Folio 拖进「应用程序」。 |
+| Windows x64 | [安装程序](https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_x64-setup.exe) | 运行下载的 EXE。 |
+| Linux x64 | [DEB](https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_amd64.deb) · [AppImage](https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_amd64.AppImage) | 用包管理器安装 DEB，或给 AppImage 执行权限后直接运行。 |
 
-已安装 v0.1.1 或更新版本，可到「偏好设置 → 外观 → 检查更新」升级。v0.1.0 预览版请下载安装包。
+已安装 v0.1.1 或更新版本，可在「偏好设置」里检查更新。当前版入口在「通用」。v0.1.0 预览版请下载安装包。
 
 ## 六个常用操作
 
@@ -37,7 +37,7 @@
 | 功能 | 用法 |
 | --- | --- |
 | 草稿和代码 | 从「新建草稿」粘贴文本，自动识别并高亮。编辑器支持格式化、查找替换、跳行和编码切换。 |
-| Markdown 与绘图 | 打开 Markdown 实时排版，可切换源码和思维导图。点画笔打开 Excalidraw，也可以把画布插入笔记。 |
+| Markdown 与绘图 | Markdown 默认分开编辑和预览，可切换思维导图。在偏好设置里可开启即时编辑与预览 Beta。点画笔打开 Excalidraw，也可以把画布插入笔记。 |
 | SSH 和 SFTP | 从「远程」按分组管理主机、保存常用脚本，同时打开多台主机的终端和文件传输标签。 |
 | 文件与 Git | 在文件树拖动文件或文件夹，右键可移回根目录。打开工作区后可按名称或正文搜索。保存前可查看文件差异，也能查看历史版本。在 Git 工作区可暂存、提交、拉取和推送。 |
 | Office 与导图 | 预览 Word、Excel、图片和 XMind。打开 XMind 后可拖动画布、滚轮缩放。可编辑 Word 普通正文、Excel 已有的普通单元格和 XMind 主题标题。 |
@@ -46,16 +46,17 @@
 | 本地终端与 SSH 隧道 | 从项目目录启动 Shell，在远程工作台管理本地、远程和动态 SOCKS 转发规则。 |
 | AI 对话 | 配置兼容的模型 API 后，在编辑器旁提问。先看建议的文件差异，再决定是否应用。 |
 
-新手可以从工作区的「示例 → 阅读」打开带划线、笔记和脑图的样例。同步同一个工作区文件夹时，阅读标注、主题和字体随 `.folio` 一起带走，已加密的 SSH 和模型配置用原口令解锁。
+新手可以从工作区的「示例 → 阅读」打开带划线、笔记和脑图的样例。同步同一个工作区文件夹时，阅读标注和远程规则随 `.folio` 一起带走，已加密的 SSH 和模型配置用原口令解锁。
 
 Folio 用系统 WebView 显示界面，公式和图表按需加载，文件索引在后台建立。
 
-## v0.1.12 更新
+## v0.1.13 更新
 
-- Markdown 正文、代码块和表格编辑时去掉整圈描边。命令面板、搜索和表单改用细底线，按钮仍可用 Tab 定位。
-- 示例恢复先写完文件，再放入目标目录。新增「报名核对」示例，可用表格、CSV 搜索和 JSON 格式化核对六场活动。
+- 顶栏可打开文件或文件夹。侧栏只显示可切换的工作区，切换时保留标签、草稿和光标。
+- 笔记待办支持搜索和翻页。LaTeX 首次打开即可显示正文。
+- 简化偏好设置和远程脚本界面。Markdown 默认分开编辑和预览，即时编辑可在设置里开启。
 
-[发行说明](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.12) · [SHA-256 校验文件](https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/SHA256SUMS.txt)
+[发行说明](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.13) · [SHA-256 校验文件](https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/SHA256SUMS.txt)
 
 ## 反馈
 

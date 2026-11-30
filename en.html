@@ -40,7 +40,7 @@
       </figure>
       <div class="story-steps">
         <article class="story-step" id="paste"><h3>Paste into a draft</h3><p>Paste a JSON snippet or YAML with comments into a new draft. Folio detects the format and highlights the text. Change the detected format in the lower-right corner, or click Format to tidy up indentation.</p></article>
-        <article class="story-step" id="markdown"><h3>Live Markdown</h3><p>Need to check how a table or checklist looks? Open the Markdown note and see the layout update as you type. Resize images as you work, then export the note as Word, HTML, or PDF.</p></article>
+        <article class="story-step" id="markdown"><h3>Markdown editing and preview</h3><p>Click the eye icon to check how a table or checklist looks. If you prefer to see the layout as you type, enable live editing in Preferences. Export the result to Word, HTML, or PDF.</p></article>
         <article class="story-step" id="drawing"><h3>Draw inside a note</h3><p>When a process is hard to describe in words, open Excalidraw from the toolbar or insert a canvas in Markdown. Save the drawing to see it in the note. Use Insert Image to add a screenshot.</p></article>
         <article class="story-step" id="hosts"><h3>Organize hosts</h3><p>Development and test hosts can be easy to mix up. Open Remote and search by name, address, or group. Start SSH or SFTP from the host row.</p></article>
         <article class="story-step" id="terminal"><h3>SSH terminal</h3><p>Something broke on the test server and you need to check its logs. Click Connect to open an SSH terminal tab. Save commands you run every day as scripts.</p></article>
@@ -56,7 +56,7 @@
         <h3>Writing and editing</h3>
         <dl>
           <div><dt>Drafts and code</dt><dd>Paste JSON, YAML, or code for format detection and syntax highlighting. Change the format in the lower-right corner, format the text, find and replace, or switch encoding.</dd></div>
-          <div><dt>Markdown and drawing</dt><dd>Switch between live layout, source, and mind map views. Work with tables, checklists, formulas, Mermaid, and resizable images, or insert an Excalidraw canvas. Rebind writing shortcuts. The top-right code block controls let you copy code, find languages like Java, or enter a custom language identifier.</dd></div>
+          <div><dt>Markdown and drawing</dt><dd>Switch between source, preview, and mind map. Enable Live Editing and Preview Beta in Preferences. Work with tables, checklists, formulas, Mermaid, and resizable images, or insert an Excalidraw canvas. Rebind writing shortcuts. The top-right code block controls let you copy code, find languages like Java, or enter a custom language identifier.</dd></div>
           <div><dt>Document export</dt><dd>Save Markdown as Word, HTML, or PDF from the document menu. Bundle the source and its local assets in a ZIP.</dd></div>
         </dl>
       </section>
@@ -79,11 +79,11 @@
       <section class="feature-group">
         <h3>Workspace tools</h3>
         <dl>
-          <div><dt>Files and folders</dt><dd>Drag files or folders to reorder or move them. Hover to expand a folder, or drag to the top or bottom edge to scroll. Open and save files in Folio’s own picker.</dd></div>
+          <div><dt>Files and folders</dt><dd>Drag files or folders to reorder or move them. Hover to expand a folder, or drag to the top or bottom edge to scroll. Open files or folders from the toolbar and switch recent workspaces in the sidebar.</dd></div>
           <div><dt>Search, version history, and Git</dt><dd>Find files by name, path, or contents. Compare external changes or review earlier versions. Stage, commit, pull, and push in an existing Git workspace.</dd></div>
           <div><dt>AI chat and MCP</dt><dd>Connect a compatible model to ask questions beside the editor and review proposed text changes. Separately grant local MCP assistants access to a folder you choose.</dd></div>
-          <div><dt>Tasks and focus time</dt><dd>Review Markdown checklists or manage tasks in list, board, or calendar views. Start a focus timer from the toolbar.</dd></div>
-          <div><dt>Themes, sync, and backups</dt><dd>Set separate fonts for the interface, editor, and terminal. Sync themes, fonts, reading notes, and remote rules with the workspace, or export an encrypted settings backup.</dd></div>
+          <div><dt>Tasks and focus time</dt><dd>Review Markdown checklists on Home, or search and page through them in Tasks. Manage workspace tasks in list, board, or calendar view. Start a focus timer from the toolbar.</dd></div>
+          <div><dt>Sync and backups</dt><dd>Sync reading notes and remote rules with the workspace. Adjust editor and terminal text sizes independently. Export an encrypted settings backup.</dd></div>
         </dl>
       </section>
     </div>
@@ -92,13 +92,13 @@
     <h2 id="local-title">Your files stay local</h2>
     <div class="grid">
       <article><h3>Keep working offline</h3><p>Write Markdown, draw in Excalidraw, and read local PDFs and EPUBs offline. SSH, SFTP, and hosted AI services need a connection.</p></article>
-      <article><h3>Pick up on another computer</h3><p>Sync the workspace with iCloud or another folder sync tool to take your reading notes, theme, and font settings with you. Workspace SSH credentials and model API keys are encrypted. Use the original passphrases to unlock them.</p></article>
+      <article><h3>Pick up on another computer</h3><p>Sync the workspace with iCloud or another folder sync tool to take your reading notes and remote rules with you. Workspace SSH credentials and model API keys are encrypted. Use the original passphrases to unlock them.</p></article>
     </div>
   </section>
   <section class="capabilities performance" id="performance" aria-labelledby="performance-title">
     <h2 id="performance-title">Downloads and resource use</h2>
     <div class="grid">
-      <article><strong>About 30 to 33 MB</strong><h3>Installers</h3><p>Download sizes for the macOS, Windows, and Linux DEB installers. The portable AppImage is about 112 MB.</p></article>
+      <article><strong>About 30 to 34 MB</strong><h3>Installers</h3><p>Download sizes for the macOS, Windows, and Linux DEB installers. The portable AppImage is about 112 MB.</p></article>
       <article><h3>Rendering on demand</h3><p>Folio uses the system WebView. Formula and diagram rendering load on demand and are released when you close the last Markdown document.</p></article>
       <article><h3>Background indexing</h3><p>Start editing as soon as you open a folder. Folio indexes its files in the background.</p></article>
     </div>
@@ -106,28 +106,28 @@
   </div>
   <section class="download-section" id="download" aria-labelledby="download-title">
     <header class="download-heading">
-      <div><p class="download-version">v0.1.12</p><h2 id="download-title">Download Folio</h2></div>
+      <div><p class="download-version">v0.1.13</p><h2 id="download-title">Download Folio</h2></div>
       <div class="download-links">
-        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.12">Release notes and checksums ↗</a>
+        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.13">Release notes and checksums ↗</a>
         <a class="release-link" href="https://github.com/bujiuzhi/Folio/issues">Report an issue <span aria-hidden="true">↗</span></a>
       </div>
     </header>
     <div class="download-platforms">
       <article class="download-platform"><h3>macOS</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_aarch64.dmg"><span><strong>Apple silicon</strong><small>DMG · 32.8 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_x64.dmg"><span><strong>Intel</strong><small>DMG · 33.0 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_aarch64.dmg"><span><strong>Apple silicon</strong><small>DMG · 32.5 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_x64.dmg"><span><strong>Intel</strong><small>DMG · 33.3 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
       <article class="download-platform"><h3>Windows</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 30.2 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 30.7 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
       <article class="download-platform"><h3>Linux</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_amd64.deb"><span><strong>DEB x64</strong><small>31.7 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.12/Folio_0.1.12_amd64.AppImage"><span><strong>AppImage x64</strong><small>111.6 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_amd64.deb"><span><strong>DEB x64</strong><small>32.4 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.13/Folio_0.1.13_amd64.AppImage"><span><strong>AppImage x64</strong><small>112.2 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
     </div>

@@ -7,7 +7,7 @@
 <title>Folio · 简页</title>
 <link rel="alternate" hreflang="en" href="en.html">
 <link rel="icon" href="assets/brand/folio.png">
-<link rel="stylesheet" href="assets/site/showcase.css?v=issue-links">
+<link rel="stylesheet" href="assets/site/showcase.css?v=0.1.15">
 </head>
 <body>
 <header class="masthead">
@@ -56,7 +56,8 @@
         <h3>写作与编辑</h3>
         <dl>
           <div><dt>草稿与代码</dt><dd>粘贴 JSON、YAML 或代码后自动识别并高亮，右下角可切换格式。支持格式化、查找替换和切换编码。</dd></div>
-          <div><dt>Markdown 与绘图</dt><dd>在源码、预览、分栏预览和脑图间切换。偏好设置里可开启即时编辑与预览 Beta。支持表格、待办、公式、Mermaid 和图片尺寸调整，也可插入 Excalidraw 画布。常用编辑快捷键可改绑。代码块右上角可复制代码、搜索 Java 等高亮语言，也能输入自定义语言标识。</dd></div>
+          <div><dt>原生笔记</dt><dd>拖动内容块排成多列，引用其他笔记，导入或导出 Markdown。</dd></div>
+          <div><dt>Markdown 与绘图</dt><dd>在源码、预览、分栏预览和脑图间切换。偏好设置里可开启所见即所得。支持表格、待办、公式、Mermaid 和图片尺寸调整，也可插入 Excalidraw 画布。常用编辑快捷键可改绑。代码块右上角可复制代码、搜索 Java 等高亮语言，也能输入自定义语言标识。</dd></div>
           <div><dt>导出文档</dt><dd>从文档菜单把 Markdown 保存为 Word、HTML 或 PDF，也可把原稿和本地资源打包成 ZIP。</dd></div>
         </dl>
       </section>
@@ -64,8 +65,8 @@
         <h3>阅读与文件格式</h3>
         <dl>
           <div><dt>PDF 与 EPUB</dt><dd>用目录和书签定位，选中文字划线或记笔记。点正文高亮在右侧看笔记，把摘录按页或章节导出为 XMind。</dd></div>
-          <div><dt>Word 与 Excel</dt><dd>直接打开 DOCX 和 XLSX，修改普通正文、已有普通单元格和部分公式。数组公式区域只读。</dd></div>
-          <div><dt>脑图、图片与 LaTeX</dt><dd>打开 XMind 可拖动画布、滚轮缩放和编辑主题。常见图片可直接预览，LaTeX 可打开同目录的同名 PDF 成稿。</dd></div>
+          <div><dt>Word 与 Excel</dt><dd>在 Word 中查找正文、跳转页面或编辑普通段落。在 Excel 中连续滚动、复制区域和编辑部分公式。数组公式区域只读。</dd></div>
+          <div><dt>脑图、图片与 LaTeX</dt><dd>打开 XMind 可拖动画布、滚轮缩放和编辑主题。常见图片可直接预览，LaTeX 支持在源码旁预览编译结果。</dd></div>
         </dl>
       </section>
       <section class="feature-group">
@@ -73,7 +74,7 @@
         <dl>
           <div><dt>本地终端与 SSH</dt><dd>从当前目录启动 Shell。在「远程」按组找主机、打开 SSH，或运行保存的常用脚本。</dd></div>
           <div><dt>多标签 SFTP</dt><dd>给不同主机各开一个标签，在本机和服务器之间上传或下载文件。</dd></div>
-          <div><dt>SSH 密钥与隧道</dt><dd>生成或导入 SSH 密钥，管理主机指纹。凭据用口令加密保存，支持本地、远程和 SOCKS 端口转发。</dd></div>
+          <div><dt>SSH 密钥与隧道</dt><dd>生成或导入 SSH 密钥，管理主机指纹。凭据加密保存，支持本地、远程和 SOCKS 端口转发。</dd></div>
         </dl>
       </section>
       <section class="feature-group">
@@ -92,13 +93,13 @@
     <h2 id="local-title">文件留在本地</h2>
     <div class="grid">
       <article><h3>断网也能编辑</h3><p>笔记和代码保存在你选的文件夹。断网时照样能写 Markdown、画图、读本地 PDF 和 EPUB。连服务器、传文件或使用在线 AI 服务时再联网。</p></article>
-      <article><h3>换电脑继续用</h3><p>通过 iCloud 等工具同步工作区，阅读笔记和远程规则随文件夹一起带走。工作区里的 SSH 凭据和模型 API 密钥加密保存，到另一台电脑用原口令解锁。</p></article>
+      <article><h3>换电脑继续用</h3><p>通过 iCloud 等工具同步工作区，阅读笔记和远程规则随文件夹一起带走。工作区里的 SSH 凭据和模型 API 密钥加密保存，换机时请通过偏好设置迁移加密备份。</p></article>
     </div>
   </section>
   <section class="capabilities performance" id="performance" aria-labelledby="performance-title">
     <h2 id="performance-title">安装包与资源占用</h2>
     <div class="grid">
-      <article><strong>约 30 至 34 MB</strong><h3>安装包</h3><p>v0.1.14 的 macOS、Windows 和 Linux DEB 下载大小。便携 AppImage 约 112 MB。</p></article>
+      <article><strong>v0.1.15</strong><h3>桌面安装包</h3><p>按系统和芯片选择下方安装包。发行页提供 SHA-256 校验文件。</p></article>
       <article><h3>按需加载排版组件</h3><p>用系统 WebView 显示界面。公式和图表按需加载，关闭最后一个 Markdown 文档时释放排版上下文。</p></article>
       <article><h3>后台索引文件</h3><p>打开文件夹就能开始编辑。Folio 在后台建立文件索引。</p></article>
     </div>
@@ -106,34 +107,34 @@
   </div>
   <section class="download-section" id="download" aria-labelledby="download-title">
     <header class="download-heading">
-      <div><p class="download-version">v0.1.14</p><h2 id="download-title">下载 Folio</h2></div>
+      <div><p class="download-version">v0.1.15</p><h2 id="download-title">下载 Folio</h2></div>
       <div class="download-links">
-        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.14">发行说明与校验文件 ↗</a>
+        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15">发行说明与校验文件 ↗</a>
         <a class="release-link" href="https://github.com/bujiuzhi/Folio/issues">反馈问题 <span aria-hidden="true">↗</span></a>
       </div>
     </header>
     <div class="download-platforms">
       <article class="download-platform"><h3>macOS</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_aarch64.dmg"><span><strong>Apple 芯片</strong><small>DMG · 32.5 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_x64.dmg"><span><strong>Intel</strong><small>DMG · 33.3 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_aarch64.dmg"><span><strong>Apple 芯片</strong><small>DMG · 34.3 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64.dmg"><span><strong>Intel</strong><small>DMG · 35.1 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
       <article class="download-platform"><h3>Windows</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 30.7 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 31.5 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
       <article class="download-platform"><h3>Linux</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_amd64.deb"><span><strong>DEB x64</strong><small>32.4 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_amd64.AppImage"><span><strong>AppImage x64</strong><small>112.2 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.deb"><span><strong>DEB x64</strong><small>33.6 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.AppImage"><span><strong>AppImage x64</strong><small>113.3 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
     </div>
   </section>
 </main>
-<script type="module" src="assets/site/showcase.js"></script>
+<script type="module" src="assets/site/showcase.js?v=0.1.15"></script>
 <script type="module" src="assets/site/film-controls.js"></script>
 </body>
 </html>

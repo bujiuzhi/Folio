@@ -7,7 +7,7 @@
 <title>Folio</title>
 <link rel="alternate" hreflang="zh-CN" href="index.html">
 <link rel="icon" href="assets/brand/folio.png">
-<link rel="stylesheet" href="assets/site/showcase.css?v=issue-links">
+<link rel="stylesheet" href="assets/site/showcase.css?v=0.1.15">
 </head>
 <body>
 <header class="masthead">
@@ -56,7 +56,8 @@
         <h3>Writing and editing</h3>
         <dl>
           <div><dt>Drafts and code</dt><dd>Paste JSON, YAML, or code for format detection and syntax highlighting. Change the format in the lower-right corner, format the text, find and replace, or switch encoding.</dd></div>
-          <div><dt>Markdown and drawing</dt><dd>Switch between source, preview, side-by-side preview, and mind map. Enable Live Editing and Preview Beta in Preferences. Work with tables, checklists, formulas, Mermaid, and resizable images, or insert an Excalidraw canvas. Rebind writing shortcuts. The top-right code block controls let you copy code, find languages like Java, or enter a custom language identifier.</dd></div>
+          <div><dt>Folio notes</dt><dd>Arrange blocks in columns, link notes, and exchange Markdown files.</dd></div>
+          <div><dt>Markdown and drawing</dt><dd>Switch between source, preview, side-by-side preview, and mind map. Enable visual editing in Preferences. Work with tables, checklists, formulas, Mermaid, and resizable images, or insert an Excalidraw canvas. Rebind writing shortcuts. The top-right code block controls let you copy code, find languages like Java, or enter a custom language identifier.</dd></div>
           <div><dt>Document export</dt><dd>Save Markdown as Word, HTML, or PDF from the document menu. Bundle the source and its local assets in a ZIP.</dd></div>
         </dl>
       </section>
@@ -64,8 +65,8 @@
         <h3>Reading and file formats</h3>
         <dl>
           <div><dt>PDF and EPUB</dt><dd>Use the outline and bookmarks to find a passage. Highlight text, open its note in the sidebar, and export highlights to XMind by page or chapter.</dd></div>
-          <div><dt>Word and Excel</dt><dd>Open DOCX and XLSX to change plain body text, existing ordinary cells, and supported formulas. Array formula regions are read-only.</dd></div>
-          <div><dt>Mind maps, images, and LaTeX</dt><dd>Pan and zoom XMind maps and edit their topics. Preview common image formats or open an existing PDF with the same name as a LaTeX source file.</dd></div>
+          <div><dt>Word and Excel</dt><dd>Search Word documents, jump to pages, and edit plain paragraphs. Scroll through Excel sheets, copy ranges, and edit supported formulas. Array formula regions are read-only.</dd></div>
+          <div><dt>Mind maps, images, and LaTeX</dt><dd>Pan and zoom XMind maps and edit their topics. Preview common image formats or preview compiled LaTeX beside the source.</dd></div>
         </dl>
       </section>
       <section class="feature-group">
@@ -73,7 +74,7 @@
         <dl>
           <div><dt>Local terminal and SSH</dt><dd>Start a shell in the current directory. In Remote, browse grouped hosts, open SSH, or run a saved script.</dd></div>
           <div><dt>Multi-tab SFTP</dt><dd>Open a separate tab for each host to upload or download files between your computer and the server.</dd></div>
-          <div><dt>SSH keys and tunnels</dt><dd>Generate or import SSH keys and manage host fingerprints. Protect credentials with a passphrase and configure local, remote, or SOCKS forwarding.</dd></div>
+          <div><dt>SSH keys and tunnels</dt><dd>Generate or import SSH keys and manage host fingerprints. Store credentials encrypted and configure local, remote, or SOCKS forwarding.</dd></div>
         </dl>
       </section>
       <section class="feature-group">
@@ -92,13 +93,13 @@
     <h2 id="local-title">Your files stay local</h2>
     <div class="grid">
       <article><h3>Keep working offline</h3><p>Write Markdown, draw in Excalidraw, and read local PDFs and EPUBs offline. SSH, SFTP, and hosted AI services need a connection.</p></article>
-      <article><h3>Pick up on another computer</h3><p>Sync the workspace with iCloud or another folder sync tool to take your reading notes and remote rules with you. Workspace SSH credentials and model API keys are encrypted. Use the original passphrases to unlock them.</p></article>
+      <article><h3>Pick up on another computer</h3><p>Sync the workspace with iCloud or another folder sync tool to take your reading notes and remote rules with you. Workspace SSH credentials and model API keys are encrypted. Transfer them via an encrypted backup in Preferences.</p></article>
     </div>
   </section>
   <section class="capabilities performance" id="performance" aria-labelledby="performance-title">
     <h2 id="performance-title">Downloads and resource use</h2>
     <div class="grid">
-      <article><strong>About 30 to 34 MB</strong><h3>Installers</h3><p>Download sizes for the macOS, Windows, and Linux DEB installers. The portable AppImage is about 112 MB.</p></article>
+      <article><strong>v0.1.15</strong><h3>Desktop downloads</h3><p>Choose your platform below. Check file integrity with SHA-256 on the release page.</p></article>
       <article><h3>Rendering on demand</h3><p>Folio uses the system WebView. Formula and diagram rendering load on demand and are released when you close the last Markdown document.</p></article>
       <article><h3>Background indexing</h3><p>Start editing as soon as you open a folder. Folio indexes its files in the background.</p></article>
     </div>
@@ -106,34 +107,34 @@
   </div>
   <section class="download-section" id="download" aria-labelledby="download-title">
     <header class="download-heading">
-      <div><p class="download-version">v0.1.14</p><h2 id="download-title">Download Folio</h2></div>
+      <div><p class="download-version">v0.1.15</p><h2 id="download-title">Download Folio</h2></div>
       <div class="download-links">
-        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.14">Release notes and checksums ↗</a>
+        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15">Release notes and checksums ↗</a>
         <a class="release-link" href="https://github.com/bujiuzhi/Folio/issues">Report an issue <span aria-hidden="true">↗</span></a>
       </div>
     </header>
     <div class="download-platforms">
       <article class="download-platform"><h3>macOS</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_aarch64.dmg"><span><strong>Apple silicon</strong><small>DMG · 32.5 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_x64.dmg"><span><strong>Intel</strong><small>DMG · 33.3 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_aarch64.dmg"><span><strong>Apple silicon</strong><small>DMG · 34.3 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64.dmg"><span><strong>Intel</strong><small>DMG · 35.1 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
       <article class="download-platform"><h3>Windows</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 30.7 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 31.5 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
       <article class="download-platform"><h3>Linux</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_amd64.deb"><span><strong>DEB x64</strong><small>32.4 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.14/Folio_0.1.14_amd64.AppImage"><span><strong>AppImage x64</strong><small>112.2 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.deb"><span><strong>DEB x64</strong><small>33.6 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.AppImage"><span><strong>AppImage x64</strong><small>113.3 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
     </div>
   </section>
 </main>
-<script type="module" src="assets/site/showcase.js"></script>
+<script type="module" src="assets/site/showcase.js?v=0.1.15"></script>
 <script type="module" src="assets/site/film-controls.js"></script>
 </body>
 </html>

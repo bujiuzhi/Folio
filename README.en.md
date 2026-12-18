@@ -2,7 +2,7 @@
   <img src="assets/brand/folio.png" width="72" height="72" alt="">
   <h1>Folio</h1>
   <p>A local workspace for Markdown, code, reading notes, and SSH.</p>
-  <p><a href="https://bujiuzhi.github.io/Folio/en.html">Website</a> · <a href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15">Download v0.1.15</a> · <a href="https://bujiuzhi.github.io/Folio/assets/video/folio.mp4?v=promo2">53-second product film</a></p>
+  <p><a href="https://bujiuzhi.github.io/Folio/en.html">Website</a> · <a href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.16">Download v0.1.16</a> · <a href="https://bujiuzhi.github.io/Folio/assets/video/folio.mp4?v=promo2">53-second product film</a></p>
   <p><a href="README.md">中文</a> · <a href="README.en.md">English</a></p>
 </div>
 
@@ -10,11 +10,12 @@
 
 | Platform | Installer | Installation |
 | --- | --- | --- |
-| macOS | [Apple silicon](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_aarch64.dmg) · [Intel](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64.dmg) | Open the DMG and drag Folio into Applications. |
-| Windows x64 | [Installer](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64-setup.exe) | Run the downloaded EXE. |
-| Linux x64 | [DEB](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.deb) · [AppImage](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.AppImage) | Install the DEB with your package manager, or make the AppImage executable and run it. |
+| macOS | [Apple silicon](https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/Folio_0.1.16_aarch64.dmg) | Open the DMG and drag Folio into Applications. |
+| Windows x64 | [Installer](https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/Folio_0.1.16_x64-setup.exe) | Run the downloaded EXE. |
 
-For v0.1.1 and later, use Check for Updates in Preferences. In the current version, it is under General. If you have the v0.1.0 preview, download an installer.
+[Intel Mac and Linux archive · v0.1.15](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15)
+
+On Apple silicon and Windows x64, for v0.1.1 and later, use Check for Updates in Preferences. In the current version, it is under General. If you have the v0.1.0 preview, download an installer.
 
 ## Six things to try
 
@@ -46,18 +47,18 @@ For v0.1.1 and later, use Check for Updates in Preferences. In the current versi
 | Local terminal and SSH tunnels | Start a shell in the project folder. Manage local, remote, and dynamic SOCKS forwarding rules in Remote. |
 | AI chat | Connect a compatible model API and ask questions beside the editor. Review suggested file changes before applying them. |
 
-Open the bundled reading examples to try the included notes, highlights, and mind maps. Sync your workspace folder to take reading annotations and remote rules with you in `.folio`. Transfer SSH and model settings using an encrypted backup in Preferences.
+Open the bundled reading examples to try the included notes, highlights, and mind maps. Use Preferences to back up the workspace and app settings separately before moving to another device.
 
 Folio uses the system WebView, loads formula and diagram rendering on demand, and indexes files in the background.
 
-## What's new in v0.1.15
+## What's new in v0.1.16
 
-- Create Folio notes with columns, cross-note references, collections, and Markdown import and export. Drag files or tabs to view two documents side by side.
-- Scroll continuously in Excel, paste ranges, and edit in the formula bar. Search Word documents, jump to a page, or read in narrow panes.
-- Preview compiled LaTeX beside the source and install typesetting tools on demand. Enable visual Markdown editing in Preferences.
-- Organize hosts, scripts, and keys in groups. Back up your workspace and settings before upgrading. Review migration of older encrypted settings in Preferences.
+- Save favorite files, folders and note collections. Filter search results by file type and jump from excerpts in notes back to PDF or EPUB passages.
+- Open documents through the system’s Open With menu. This release improves tab switching, split resizing and recovery of unsaved edits.
+- Reconnect SSH in the same tab and search terminal output. Stop SFTP batches after the current file and retry unfinished items.
+- Move your workspace using an encrypted archive and restore it to a separate folder. Export SSH, model settings and preferences in a separate encrypted configuration backup. Save drafts and keep your originals before upgrading.
 
-[Release notes](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15) · [SHA-256 checksums](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/SHA256SUMS.txt)
+[Release notes](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.16) · [SHA-256 checksums](https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/SHA256SUMS.txt)
 
 ## Feedback
 

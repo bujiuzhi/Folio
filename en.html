@@ -7,7 +7,7 @@
 <title>Folio</title>
 <link rel="alternate" hreflang="zh-CN" href="index.html">
 <link rel="icon" href="assets/brand/folio.png">
-<link rel="stylesheet" href="assets/site/showcase.css?v=0.1.15">
+<link rel="stylesheet" href="assets/site/showcase.css?v=0.1.16">
 </head>
 <body>
 <header class="masthead">
@@ -43,7 +43,7 @@
         <article class="story-step" id="markdown"><h3>Markdown editing and preview</h3><p>Use Side-by-side Preview to edit Markdown on the left and see formatted tables and checklists on the right. Export the result to Word, HTML, or PDF.</p></article>
         <article class="story-step" id="drawing"><h3>Draw inside a note</h3><p>When a process is hard to describe in words, open Excalidraw from the toolbar or insert a canvas in Markdown. Save the drawing to see it in the note. Use Insert Image to add a screenshot.</p></article>
         <article class="story-step" id="hosts"><h3>Organize hosts</h3><p>Development and test hosts can be easy to mix up. Open Remote and search by name, address, or group. Start SSH or SFTP from the host row.</p></article>
-        <article class="story-step" id="terminal"><h3>SSH terminal</h3><p>Something broke on the test server and you need to check its logs. Click Connect to open an SSH terminal tab. Save commands you run every day as scripts.</p></article>
+        <article class="story-step" id="terminal"><h3>SSH terminal</h3><p>Search terminal output or run a saved script. If SSH disconnects, reconnect in the same tab.</p></article>
         <article class="story-step" id="remote"><h3>SFTP transfers</h3><p>Need logs from two machines? Open an SFTP tab for each host and transfer files between the server and your local folder.</p></article>
       </div>
     </div>
@@ -84,7 +84,7 @@
           <div><dt>Search, version history, and Git</dt><dd>Find files by name, path, or contents. Compare external changes or review earlier versions. Stage, commit, pull, and push in an existing Git workspace.</dd></div>
           <div><dt>AI chat and MCP</dt><dd>Connect a compatible model to ask questions beside the editor and review proposed text changes. Separately grant local MCP assistants access to a folder you choose.</dd></div>
           <div><dt>Tasks and focus time</dt><dd>Review Markdown checklists on Home, or search and page through them in Tasks. Clear a search or retry a failed load in place. Manage workspace tasks in list, board, or calendar view. Start a focus timer from the toolbar.</dd></div>
-          <div><dt>Sync and backups</dt><dd>Sync reading notes and remote rules with the workspace. Adjust editor and terminal text sizes independently. Export an encrypted settings backup.</dd></div>
+          <div><dt>Sync and backups</dt><dd>Export separate encrypted backups for workspace files and app settings. Restore a copy without replacing the original workspace.</dd></div>
         </dl>
       </section>
     </div>
@@ -93,13 +93,13 @@
     <h2 id="local-title">Your files stay local</h2>
     <div class="grid">
       <article><h3>Keep working offline</h3><p>Write Markdown, draw in Excalidraw, and read local PDFs and EPUBs offline. SSH, SFTP, and hosted AI services need a connection.</p></article>
-      <article><h3>Pick up on another computer</h3><p>Sync the workspace with iCloud or another folder sync tool to take your reading notes and remote rules with you. Workspace SSH credentials and model API keys are encrypted. Transfer them via an encrypted backup in Preferences.</p></article>
+      <article><h3>Pick up on another computer</h3><p>Export an encrypted workspace archive to restore documents, annotations, tasks and favorites in a separate folder. Back up SSH and model settings separately.</p></article>
     </div>
   </section>
   <section class="capabilities performance" id="performance" aria-labelledby="performance-title">
     <h2 id="performance-title">Downloads and resource use</h2>
     <div class="grid">
-      <article><strong>v0.1.15</strong><h3>Desktop downloads</h3><p>Choose your platform below. Check file integrity with SHA-256 on the release page.</p></article>
+      <article><strong>v0.1.16</strong><h3>Desktop downloads</h3><p>Choose your platform below. Check file integrity with SHA-256 on the release page.</p></article>
       <article><h3>Rendering on demand</h3><p>Folio uses the system WebView. Formula and diagram rendering load on demand and are released when you close the last Markdown document.</p></article>
       <article><h3>Background indexing</h3><p>Start editing as soon as you open a folder. Folio indexes its files in the background.</p></article>
     </div>
@@ -107,34 +107,28 @@
   </div>
   <section class="download-section" id="download" aria-labelledby="download-title">
     <header class="download-heading">
-      <div><p class="download-version">v0.1.15</p><h2 id="download-title">Download Folio</h2></div>
+      <div><p class="download-version">v0.1.16</p><h2 id="download-title">Download Folio</h2></div>
       <div class="download-links">
-        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15">Release notes and checksums ↗</a>
+        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15">Intel Mac &amp; Linux · v0.1.15 ↗</a>
+        <a class="release-link" href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.16">Release notes and checksums ↗</a>
         <a class="release-link" href="https://github.com/bujiuzhi/Folio/issues">Report an issue <span aria-hidden="true">↗</span></a>
       </div>
     </header>
     <div class="download-platforms">
       <article class="download-platform"><h3>macOS</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_aarch64.dmg"><span><strong>Apple silicon</strong><small>DMG · 34.3 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64.dmg"><span><strong>Intel</strong><small>DMG · 35.1 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/Folio_0.1.16_aarch64.dmg"><span><strong>Apple silicon</strong><small>DMG · 34.4 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
       <article class="download-platform"><h3>Windows</h3>
         <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 31.5 MB</small></span><span class="download-arrow">↓</span></a>
-        </div>
-      </article>
-      <article class="download-platform"><h3>Linux</h3>
-        <div class="download-options">
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.deb"><span><strong>DEB x64</strong><small>33.6 MB</small></span><span class="download-arrow">↓</span></a>
-        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.AppImage"><span><strong>AppImage x64</strong><small>113.3 MB</small></span><span class="download-arrow">↓</span></a>
+        <a class="download-build" href="https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/Folio_0.1.16_x64-setup.exe"><span><strong>Windows x64</strong><small>EXE · 31.5 MB</small></span><span class="download-arrow">↓</span></a>
         </div>
       </article>
     </div>
   </section>
 </main>
-<script type="module" src="assets/site/showcase.js?v=0.1.15"></script>
+<script type="module" src="assets/site/showcase.js?v=0.1.16"></script>
 <script type="module" src="assets/site/film-controls.js"></script>
 </body>
 </html>

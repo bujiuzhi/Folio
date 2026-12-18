@@ -2,7 +2,7 @@
   <img src="assets/brand/folio.png" width="72" height="72" alt="">
   <h1>Folio · 简页</h1>
   <p>本地文件工作台。写 Markdown、改代码、给文档做笔记，也能用 SSH 连服务器。</p>
-  <p><a href="https://bujiuzhi.github.io/Folio/">官网</a> · <a href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15">下载 v0.1.15</a> · <a href="https://bujiuzhi.github.io/Folio/assets/video/folio.mp4?v=promo2">53 秒产品宣传片</a></p>
+  <p><a href="https://bujiuzhi.github.io/Folio/">官网</a> · <a href="https://github.com/bujiuzhi/Folio/releases/tag/v0.1.16">下载 v0.1.16</a> · <a href="https://bujiuzhi.github.io/Folio/assets/video/folio.mp4?v=promo2">53 秒产品宣传片</a></p>
   <p><a href="README.md">中文</a> · <a href="README.en.md">English</a></p>
 </div>
 
@@ -10,11 +10,12 @@
 
 | 平台 | 安装包 | 怎么装 |
 | --- | --- | --- |
-| macOS | [Apple 芯片](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_aarch64.dmg) · [Intel](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64.dmg) | 打开 DMG，把 Folio 拖进「应用程序」。 |
-| Windows x64 | [安装程序](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_x64-setup.exe) | 运行下载的 EXE。 |
-| Linux x64 | [DEB](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.deb) · [AppImage](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/Folio_0.1.15_amd64.AppImage) | 用包管理器安装 DEB，或给 AppImage 执行权限后直接运行。 |
+| macOS | [Apple 芯片](https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/Folio_0.1.16_aarch64.dmg) | 打开 DMG，把 Folio 拖进「应用程序」。 |
+| Windows x64 | [安装程序](https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/Folio_0.1.16_x64-setup.exe) | 运行下载的 EXE。 |
 
-已安装 v0.1.1 或更新版本，可在「偏好设置」里检查更新。当前版入口在「通用」。v0.1.0 预览版请下载安装包。
+[Intel Mac 与 Linux 历史版本 · v0.1.15](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15)
+
+Apple 芯片 Mac 和 Windows x64 已安装 v0.1.1 或更新版本，可在「偏好设置」里检查更新。当前版入口在「通用」。v0.1.0 预览版请下载安装包。
 
 ## 六个常用操作
 
@@ -46,18 +47,18 @@
 | 本地终端与 SSH 隧道 | 从项目目录启动 Shell，在远程工作台管理本地、远程和动态 SOCKS 转发规则。 |
 | AI 对话 | 配置兼容的模型 API 后，在编辑器旁提问。先看建议的文件差异，再决定是否应用。 |
 
-新手可以从工作区的「示例 → 阅读」打开带划线、笔记和脑图的样例。同步同一个工作区文件夹时，阅读标注和远程规则随 `.folio` 一起带走，换机时请从偏好设置导出并导入加密备份。
+新手可以从工作区的「示例 → 阅读」打开带划线、笔记和脑图的样例。换机时请在偏好设置中分别备份工作区和应用配置。
 
 Folio 用系统 WebView 显示界面，公式和图表按需加载，文件索引在后台建立。
 
-## v0.1.15 更新
+## v0.1.16 更新
 
-- 新增 Folio 原生笔记，支持多列内容块、跨笔记引用、集合和 Markdown 导入导出。拖动文件或标签即可并排查看两份文档。
-- Excel 支持连续滚动、区域复制粘贴和公式栏。Word 支持页码跳转、全文查找和窄栏阅读。
-- LaTeX 源码和编译结果并排显示，可按需安装排版工具。Markdown 可在偏好设置中开启所见即所得。
-- 远程主机、脚本和密钥可分组管理。升级前建议备份工作区和配置，旧版加密配置可在偏好设置中核对迁移。
+- 收藏常用文件、文件夹和笔记集合。按类型筛选搜索结果，在 PDF、EPUB 阅读摘录和笔记之间跳转。
+- 支持从系统「打开方式」打开文档，改进文件切换、分栏调整和未保存内容恢复。
+- SSH 断线后可在原标签页重连，支持搜索终端输出。SFTP 批量传输可在当前文件完成后停止，并保留未完成项供重试。
+- 换机时可导出加密工作区迁移包，恢复到独立目录。SSH、模型和应用偏好请单独导出加密配置备份。升级前请保存草稿并保留原件。
 
-[发行说明](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.15) · [SHA-256 校验文件](https://github.com/bujiuzhi/Folio/releases/download/v0.1.15/SHA256SUMS.txt)
+[发行说明](https://github.com/bujiuzhi/Folio/releases/tag/v0.1.16) · [SHA-256 校验文件](https://github.com/bujiuzhi/Folio/releases/download/v0.1.16/SHA256SUMS.txt)
 
 ## 反馈
 
